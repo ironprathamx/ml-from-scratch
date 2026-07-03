@@ -17,29 +17,6 @@ This is a portfolio project showcasing core machine learning concepts, not a pro
 - Linear Regression: **R² = 0.745** on the held-out test set
 - Logistic Regression: **88.6% test accuracy** with comparable precision, recall, and F1 to scikit-learn
 
-## Getting Started
-
-**Requirements:** Python 3.8+, Jupyter Notebook or JupyterLab
-
-```bash
-# Clone the repository
-git clone https://github.com/ironprathamx/Regression_from_scratch.git
-cd Regression_from_scratch
-
-# Install dependencies
-pip install numpy pandas matplotlib seaborn scikit-learn jupyter
-
-# Launch Jupyter
-jupyter notebook
-```
-
-Open and run each notebook sequentially from top to bottom:
-
-1. `Linear_Regression/LinearRegFromScratch.ipynb`
-2. `Logistic_Regression/LogisticRegFromScratch.ipynb`
-
-Each notebook is self-contained — run all cells in order within the notebook's directory so relative paths to CSV files resolve correctly.
-
 ## Motivation
 
 Machine learning libraries abstract away the inner workings of algorithms, making it easy to train models with minimal code. While that convenience is valuable in practice, implementing algorithms from first principles builds a stronger foundation:
@@ -79,43 +56,6 @@ Regression_from_scratch/
 └── README.md
 ```
 
-## Algorithms Implemented
-
-### Linear Regression
-
-Linear Regression models the relationship between input features and a continuous target variable by fitting a linear function:
-
-\[
-\hat{y} = Xw + b
-\]
-
-The model learns weights \(w\) and bias \(b\) by minimizing the **Mean Squared Error** cost function using **batch gradient descent**. **L2 regularization** is applied to reduce overfitting on high-dimensional one-hot encoded features.
-
-**Intuition:** Given features like engine size, mileage, and car age, the model learns a weighted combination that best predicts a car's resale price. Each weight reflects how strongly a feature influences price, holding others constant.
-
-### Logistic Regression
-
-Logistic Regression performs **binary classification** by mapping a linear combination of features through the **sigmoid function** to produce probabilities:
-
-\[
-\hat{y} = \sigma(Xw + b) = \frac{1}{1 + e^{-(Xw + b)}}
-\]
-
-The model is trained by minimizing **binary cross-entropy loss** via gradient descent. Predictions are made by thresholding probabilities at 0.5.
-
-**Intuition:** Given morphological measurements of pumpkin seeds (area, perimeter, eccentricity, etc.), the model learns to distinguish between two pumpkin varieties based on the probability that a seed belongs to one class versus the other.
-
-## Mathematical Concepts Covered
-
-| Concept | Linear Regression | Logistic Regression |
-|---|---|---|
-| Cost / Loss Functions | Mean Squared Error (+ L2 penalty) | Binary Cross-Entropy |
-| Gradient Descent | Batch gradient descent | Batch gradient descent |
-| Vectorized Computation | Matrix multiplication for predictions & gradients | Matrix multiplication for predictions & gradients |
-| Feature Scaling | Z-score normalization | Z-score normalization |
-| Sigmoid Function | — | Sigmoid activation |
-| Binary Classification | — | One-hot encoding, thresholding |
-| Evaluation Metrics | R², RMSE | Accuracy, Confusion Matrix, Precision, Recall, F1 |
 
 ## Technologies Used
 
@@ -224,18 +164,6 @@ The custom implementation performs on par with scikit-learn across all classific
 <p align="center">
   <img src="images/logistic_regression_confusion_matrix.png" width="600">
 </p>
-
-## Skills Demonstrated
-
-- Implementing machine learning algorithms from first principles
-- Vectorized numerical computing with NumPy
-- Data preprocessing and feature engineering using Pandas
-- Gradient descent optimization
-- Mathematical implementation of Linear Regression
-- Mathematical implementation of Logistic Regression
-- Model evaluation and validation
-- Numerical stability considerations
-- Clean notebook organization and documentation
 
 ## Lessons Learned
 
